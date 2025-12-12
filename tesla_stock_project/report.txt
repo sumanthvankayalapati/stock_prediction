@@ -1,0 +1,39 @@
+Tesla Stock Trend Analysis Report
+Generated on: 2025-12-12 06:44:44.366924
+
+Data range: 2025-10-14 to 2025-12-12
+Rows: 60
+
+Latest Close Price: 221.44
+Latest MA7: 219.54
+Latest MA30: 222.56
+
+Volatility (std of daily % change): 0.7883%
+
+Latest moving-average signal (if any): None
+
+Recent signals in the dataset (last 10 rows):
+                      Date  Close        MA7       MA30 Signal
+2025-12-03 06:42:19.943372 218.10 219.234286 226.434333       
+2025-12-04 06:42:19.943372 217.33 218.775714 225.824333       
+2025-12-05 06:42:19.943372 215.98 218.330000 225.165000       
+2025-12-06 06:42:19.943372 217.20 218.190000 224.641333       
+2025-12-07 06:42:19.943372 219.26 218.042857 224.222667       
+2025-12-08 06:42:19.943372 221.12 218.062857 223.858333       
+2025-12-09 06:42:19.943372 219.45 218.348571 223.515333       
+2025-12-10 06:42:19.943372 218.83 218.452857 223.126333       
+2025-12-11 06:42:19.943372 219.49 218.761429 222.799667       
+2025-12-12 06:42:19.943372 221.44 219.541429 222.557333       
+
+Short summary:
+- If MA7 > MA30, short-term trend is generally upward; if MA7 < MA30, it's generally downward.
+- Moving-average crossovers are simplistic signals; confirm with other indicators before trading.
+- Volatility indicates how large daily percent moves are; higher = riskier in short term.
+
+Files included in this project folder:
+- tesla_stock_sample.csv (original sample data)
+- tesla_with_indicators.csv (data with MA7, MA30, signals)
+- price_ma_plot.png (price + moving averages chart)
+- daily_pct_change.png (daily percent change chart)
+- tesla_analysis.py (analysis script)
+- README.md (this project overview)
